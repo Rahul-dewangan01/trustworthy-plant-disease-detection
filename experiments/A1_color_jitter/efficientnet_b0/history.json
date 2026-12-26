@@ -1,0 +1,98 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.90401,
+    "val_loss": 0.14831,
+    "train_acc": 0.93133,
+    "val_acc": 0.98535,
+    "lr": 0.0003,
+    "epoch_time_s": 115.31,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 804.01
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.71333,
+    "val_loss": 0.1609,
+    "train_acc": 0.98431,
+    "val_acc": 0.99367,
+    "lr": 0.0003,
+    "epoch_time_s": 106.95,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.68574,
+    "val_loss": 0.16466,
+    "train_acc": 0.98818,
+    "val_acc": 0.99385,
+    "lr": 0.00028519,
+    "epoch_time_s": 107.18,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.66731,
+    "val_loss": 0.14636,
+    "train_acc": 0.9924,
+    "val_acc": 0.99602,
+    "lr": 0.00024371,
+    "epoch_time_s": 106.1,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.65456,
+    "val_loss": 0.14237,
+    "train_acc": 0.99523,
+    "val_acc": 0.99638,
+    "lr": 0.00018377,
+    "epoch_time_s": 106.28,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.64611,
+    "val_loss": 0.1319,
+    "train_acc": 0.99725,
+    "val_acc": 0.99656,
+    "lr": 0.00011723,
+    "epoch_time_s": 106.67,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.64116,
+    "val_loss": 0.12589,
+    "train_acc": 0.99857,
+    "val_acc": 0.99729,
+    "lr": 5.729e-05,
+    "epoch_time_s": 106.25,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.63916,
+    "val_loss": 0.12877,
+    "train_acc": 0.99899,
+    "val_acc": 0.99819,
+    "lr": 1.581e-05,
+    "epoch_time_s": 103.19,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.31
+  }
+]

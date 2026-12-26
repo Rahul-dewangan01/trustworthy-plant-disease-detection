@@ -1,0 +1,54 @@
+[
+  {
+    "model": "resnet50",
+    "ablation_id": "A0_baseline",
+    "temperature": 1.31852,
+    "ece_before": 0.29962,
+    "ece_after": 0.15629,
+    "mce_before": 0.52967,
+    "mce_after": 0.46454,
+    "nll_before": 3.19438,
+    "nll_after": 2.94379,
+    "brier_before": 1.02173,
+    "brier_after": 0.93736
+  },
+  {
+    "model": "efficientnet_b0",
+    "ablation_id": "A0_baseline",
+    "temperature": 1.45123,
+    "ece_before": 0.46224,
+    "ece_after": 0.25096,
+    "mce_before": 0.77413,
+    "mce_after": 0.6419,
+    "nll_before": 3.85721,
+    "nll_after": 3.29624,
+    "brier_before": 1.20879,
+    "brier_after": 1.02748
+  },
+  {
+    "model": "deit_tiny",
+    "ablation_id": "A0_baseline",
+    "temperature": 1.45435,
+    "ece_before": 0.54574,
+    "ece_after": 0.29892,
+    "mce_before": 0.71088,
+    "mce_after": 0.3923,
+    "nll_before": 4.02286,
+    "nll_after": 3.34506,
+    "brier_before": 1.28622,
+    "brier_after": 1.04654
+  },
+  {
+    "model": "efficientnet_b0",
+    "ablation_id": "A5_combined",
+    "temperature": 1.24154,
+    "ece_before": 0.25268,
+    "ece_after": 0.1369,
+    "mce_before": 0.44542,
+    "mce_after": 0.2598,
+    "nll_before": 2.85105,
+    "nll_after": 2.69251,
+    "brier_before": 0.94385,
+    "brier_after": 0.88905
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "config_id": "A0_baseline",
+    "config_name": "A0: Baseline",
+    "model": "efficientnet_b0",
+    "pv_test_acc": 0.99801,
+    "pv_test_macro_f1": 0.99723,
+    "pd_ood_acc": 0.13227,
+    "pd_ood_macro_f1": 0.1225,
+    "generalization_gap": 0.86574,
+    "ood_improvement": 0.0
+  },
+  {
+    "config_id": "A1_color_jitter",
+    "config_name": "A1: Colour Jitter",
+    "model": "efficientnet_b0",
+    "pv_test_acc": 0.99711,
+    "pv_test_macro_f1": 0.99583,
+    "pd_ood_acc": 0.16568,
+    "pd_ood_macro_f1": 0.14171,
+    "generalization_gap": 0.83143,
+    "ood_improvement": 0.03341
+  },
+  {
+    "config_id": "A2_background_replacement",
+    "config_name": "A2: Background Replacement",
+    "model": "efficientnet_b0",
+    "pv_test_acc": 0.99801,
+    "pv_test_macro_f1": 0.99667,
+    "pd_ood_acc": 0.19359,
+    "pd_ood_macro_f1": 0.16441,
+    "generalization_gap": 0.80442,
+    "ood_improvement": 0.06132
+  },
+  {
+    "config_id": "A3_randaugment",
+    "config_name": "A3: RandAugment",
+    "model": "efficientnet_b0",
+    "pv_test_acc": 0.99837,
+    "pv_test_macro_f1": 0.99752,
+    "pd_ood_acc": 0.17849,
+    "pd_ood_macro_f1": 0.16692,
+    "generalization_gap": 0.81988,
+    "ood_improvement": 0.04622
+  },
+  {
+    "config_id": "A4_mixup_cutmix",
+    "config_name": "A4: MixUp / CutMix",
+    "model": "efficientnet_b0",
+    "pv_test_acc": 0.99873,
+    "pv_test_macro_f1": 0.99803,
+    "pd_ood_acc": 0.18352,
+    "pd_ood_macro_f1": 0.1508,
+    "generalization_gap": 0.81521,
+    "ood_improvement": 0.05125
+  },
+  {
+    "config_id": "A5_combined",
+    "config_name": "A5: All Combined",
+    "model": "efficientnet_b0",
+    "pv_test_acc": 0.99801,
+    "pv_test_macro_f1": 0.9971,
+    "pd_ood_acc": 0.26957,
+    "pd_ood_macro_f1": 0.24636,
+    "generalization_gap": 0.72844,
+    "ood_improvement": 0.1373
+  }
+]

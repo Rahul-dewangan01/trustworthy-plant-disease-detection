@@ -1,0 +1,24 @@
+{
+  "cuda_info": {
+    "torch_version": "2.5.1+cu121",
+    "cuda_compiled_version": "12.1",
+    "cudnn_version": 90100,
+    "cuda_available": true,
+    "device_count": 1,
+    "nvidia_smi": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47, 8188 MiB, 7956 MiB",
+    "device_index": 0,
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "compute_capability": "8.9",
+    "multi_processor_count": 24,
+    "total_vram_gb": 7.996,
+    "free_vram_gb": 6.939,
+    "allocated_vram_mb": 0.0
+  },
+  "smoke_test_passed": true,
+  "smoke_test_memory_mb": {
+    "allocated_mb": 5.36,
+    "reserved_mb": 22.0,
+    "max_allocated_mb": 6.8,
+    "total_mb": 8187.5
+  }
+}

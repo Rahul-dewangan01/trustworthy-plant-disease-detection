@@ -1,0 +1,95 @@
+training:
+  initial_batch_size: 16
+  fallback_batch_sizes: [8, 4]
+  effective_batch_size: 16
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  amp: true
+  max_grad_norm: 1.0
+
+  optimizer:
+    name: "adamw"
+    weight_decay: 0.0001
+    lr_by_model:
+      resnet50: 0.0002
+      efficientnet_b0: 0.0003
+      deit_tiny: 0.0001
+
+  scheduler:
+    name: "cosine"
+    min_lr: 0.000001
+    warmup_epochs: 1
+
+  loss:
+    name: "cross_entropy"
+    label_smoothing: 0.1
+
+  epochs: 8
+  early_stopping_patience: 3
+  checkpoint_every_n_epochs: 1
+
+ablations:
+  primary_model: "efficientnet_b0"
+  secondary_models: ["resnet50", "deit_tiny"]
+  configs:
+    A0_baseline:
+      name: "A0: Baseline"
+      color_jitter: false
+      background_replacement: false
+      randaugment: false
+      mixup_cutmix: false
+    A1_color_jitter:
+      name: "A1: Colour Jitter"
+      color_jitter: true
+      color_jitter_params:
+        brightness: 0.35
+        contrast: 0.35
+        saturation: 0.35
+        hue: 0.08
+      background_replacement: false
+      randaugment: false
+      mixup_cutmix: false
+    A2_background_replacement:
+      name: "A2: Background Replacement"
+      color_jitter: false
+      background_replacement: true
+      bg_replace_prob: 0.50
+      randaugment: false
+      mixup_cutmix: false
+    A3_randaugment:
+      name: "A3: RandAugment"
+      color_jitter: false
+      background_replacement: false
+      randaugment: true
+      randaugment_num_ops: 2
+      randaugment_magnitude: 9
+      mixup_cutmix: false
+    A4_mixup_cutmix:
+      name: "A4: MixUp / CutMix"
+      color_jitter: false
+      background_replacement: false
+      randaugment: false
+      mixup_cutmix: true
+      mixup_alpha: 0.4
+      cutmix_alpha: 1.0
+      mixup_prob: 0.5
+      switch_prob: 0.5
+    A5_combined:
+      name: "A5: All Combined"
+      color_jitter: true
+      color_jitter_params:
+        brightness: 0.30
+        contrast: 0.30
+        saturation: 0.30
+        hue: 0.06
+      background_replacement: true
+      bg_replace_prob: 0.50
+      randaugment: true
+      randaugment_num_ops: 2
+      randaugment_magnitude: 9
+      mixup_cutmix: true
+      mixup_alpha: 0.4
+      cutmix_alpha: 1.0
+      mixup_prob: 0.5
+      switch_prob: 0.5

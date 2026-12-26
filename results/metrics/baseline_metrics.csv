@@ -1,0 +1,4 @@
+model,display_name,family,pv_val_acc,pv_val_macro_f1,pv_test_acc,pv_test_macro_f1,pd_ood_acc,pd_ood_macro_f1,pd_ood_precision,pd_ood_recall,generalization_gap,macro_f1_gap,relative_drop_pct,total_params,params_m,gflops,inference_ms,throughput_img_s
+resnet50,ResNet-50,CNN,0.99566,0.99323,0.99693,0.99496,0.22288,0.2089,0.35255,0.23198,0.77405,0.78606,77.64,23563355,23.56,8.2635,5.548,180.24
+efficientnet_b0,EfficientNet-B0,CNN,0.99801,0.99714,0.99801,0.99723,0.13227,0.1225,0.26738,0.15803,0.86574,0.87473,86.75,4042135,4.04,0.7693,7.696,129.93
+deit_tiny,DeiT-Tiny,ViT,0.99675,0.99583,0.9962,0.99392,0.16201,0.14495,0.25505,0.16739,0.83419,0.84897,83.74,5529627,5.53,2.1493,5.9,169.48

@@ -1,0 +1,30 @@
+dataset:
+  image_size: 224
+  channels: 3
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  valid_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".webp"]
+
+  splits:
+    plantvillage:
+      train_ratio: 0.70
+      val_ratio: 0.15
+      test_ratio: 0.15
+      stratified: true
+    plantdoc:
+      calibration_ratio: 0.25
+      ood_test_ratio: 0.75
+      stratified: true
+
+  class_mapping_file: "data/splits/class_mapping.json"
+  plantvillage_manifest: "data/splits/plantvillage_splits.csv"
+  plantdoc_manifest: "data/splits/plantdoc_splits.csv"
+  dataset_stats_file: "data/splits/dataset_stats.json"
+
+  background_replacement:
+    probability: 0.50
+    blend_kernel_size: 5
+    feather_radius: 3
+    min_leaf_area_ratio: 0.08
+    max_leaf_area_ratio: 0.96
+    num_background_textures: 240

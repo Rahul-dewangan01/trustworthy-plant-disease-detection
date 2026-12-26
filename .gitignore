@@ -1,0 +1,29 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Datasets & Large Artifacts (do not commit raw datasets or large weights)
+data/raw/
+data/processed/
+data/background_images/
+*.zip
+*.tar.gz
+*.pth
+*.pt
+*.onnx
+*.ckpt
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+experiments/**/checkpoints/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

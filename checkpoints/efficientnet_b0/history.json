@@ -1,0 +1,98 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.86456,
+    "val_loss": 0.14031,
+    "train_acc": 0.94559,
+    "val_acc": 0.98897,
+    "lr": 0.0003,
+    "epoch_time_s": 103.25,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 804.83
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.69662,
+    "val_loss": 0.13966,
+    "train_acc": 0.98934,
+    "val_acc": 0.99512,
+    "lr": 0.0003,
+    "epoch_time_s": 96.47,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.67623,
+    "val_loss": 0.14481,
+    "train_acc": 0.99167,
+    "val_acc": 0.99638,
+    "lr": 0.00028519,
+    "epoch_time_s": 95.97,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.66076,
+    "val_loss": 0.13899,
+    "train_acc": 0.99446,
+    "val_acc": 0.99439,
+    "lr": 0.00024371,
+    "epoch_time_s": 95.9,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.6508,
+    "val_loss": 0.12951,
+    "train_acc": 0.9969,
+    "val_acc": 0.99656,
+    "lr": 0.00018377,
+    "epoch_time_s": 96.75,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.64258,
+    "val_loss": 0.1257,
+    "train_acc": 0.99833,
+    "val_acc": 0.99693,
+    "lr": 0.00011723,
+    "epoch_time_s": 96.41,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.63901,
+    "val_loss": 0.12215,
+    "train_acc": 0.99903,
+    "val_acc": 0.99783,
+    "lr": 5.729e-05,
+    "epoch_time_s": 97.74,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.63687,
+    "val_loss": 0.1229,
+    "train_acc": 0.99953,
+    "val_acc": 0.99801,
+    "lr": 1.581e-05,
+    "epoch_time_s": 97.08,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 765.72
+  }
+]

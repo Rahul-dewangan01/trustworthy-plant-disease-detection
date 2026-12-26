@@ -1,0 +1,65 @@
+project:
+  name: "plant-disease-robustness"
+  title: "Trustworthy Plant Disease Detection Under Distribution Shift"
+  seed: 42
+  device: "cuda"
+  require_cuda: true
+
+paths:
+  root: "."
+  data_dir: "data"
+  raw_plantvillage: "data/raw/plantvillage"
+  raw_plantdoc: "data/raw/plantdoc"
+  processed_dir: "data/processed"
+  leaf_masks_dir: "data/processed/leaf_masks"
+  background_images_dir: "data/background_images"
+  splits_dir: "data/splits"
+  checkpoints_dir: "checkpoints"
+  experiments_dir: "experiments"
+  results_dir: "results"
+  docs_dir: "docs"
+
+models:
+  architectures:
+    - "resnet50"
+    - "efficientnet_b0"
+    - "deit_tiny"
+  registry:
+    resnet50:
+      timm_name: "resnet50"
+      display_name: "ResNet-50"
+      family: "CNN"
+      dropout_rate: 0.2
+    efficientnet_b0:
+      timm_name: "efficientnet_b0"
+      display_name: "EfficientNet-B0"
+      family: "CNN"
+      dropout_rate: 0.2
+    deit_tiny:
+      timm_name: "deit_tiny_patch16_224"
+      display_name: "DeiT-Tiny"
+      family: "ViT"
+      dropout_rate: 0.1
+  pretrained: true
+
+calibration:
+  num_bins: 15
+  mc_dropout_passes: 20
+  default_rejection_threshold: 0.65
+  threshold_sweep: [0.30, 0.40, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90]
+  temperature_lr: 0.01
+  temperature_max_iter: 100
+
+explainability:
+  samples_per_category: 12
+  attention_head_fusion: "mean"
+  attention_discard_ratio: 0.9
+
+app:
+  title: "Trustworthy Plant Disease Detection"
+  default_model: "efficientnet_b0"
+  default_ablation: "A5_combined"
+  confidence_threshold: 0.65
+  mc_passes: 15
+  server_name: "127.0.0.1"
+  server_port: 7860

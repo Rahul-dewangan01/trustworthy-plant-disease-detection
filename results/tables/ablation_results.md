@@ -1,0 +1,8 @@
+| config_id                 | config_name                | model           |   pv_test_acc |   pv_test_macro_f1 |   pd_ood_acc |   pd_ood_macro_f1 |   generalization_gap |   ood_improvement |
+|:--------------------------|:---------------------------|:----------------|--------------:|-------------------:|-------------:|------------------:|---------------------:|------------------:|
+| A0_baseline               | A0: Baseline               | efficientnet_b0 |       0.99801 |            0.99723 |      0.13227 |           0.1225  |              0.86574 |           0       |
+| A1_color_jitter           | A1: Colour Jitter          | efficientnet_b0 |       0.99711 |            0.99583 |      0.16568 |           0.14171 |              0.83143 |           0.03341 |
+| A2_background_replacement | A2: Background Replacement | efficientnet_b0 |       0.99801 |            0.99667 |      0.19359 |           0.16441 |              0.80442 |           0.06132 |
+| A3_randaugment            | A3: RandAugment            | efficientnet_b0 |       0.99837 |            0.99752 |      0.17849 |           0.16692 |              0.81988 |           0.04622 |
+| A4_mixup_cutmix           | A4: MixUp / CutMix         | efficientnet_b0 |       0.99873 |            0.99803 |      0.18352 |           0.1508  |              0.81521 |           0.05125 |
+| A5_combined               | A5: All Combined           | efficientnet_b0 |       0.99801 |            0.9971  |      0.26957 |           0.24636 |              0.72844 |           0.1373  |

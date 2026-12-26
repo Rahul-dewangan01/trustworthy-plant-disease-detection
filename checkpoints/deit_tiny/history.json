@@ -1,0 +1,98 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.92156,
+    "val_loss": 0.15858,
+    "train_acc": 0.90456,
+    "val_acc": 0.97541,
+    "lr": 0.0001,
+    "epoch_time_s": 76.93,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 418.04
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.70329,
+    "val_loss": 0.15946,
+    "train_acc": 0.97582,
+    "val_acc": 0.9783,
+    "lr": 0.0001,
+    "epoch_time_s": 78.23,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.68924,
+    "val_loss": 0.1629,
+    "train_acc": 0.98132,
+    "val_acc": 0.97848,
+    "lr": 9.51e-05,
+    "epoch_time_s": 78.16,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.67114,
+    "val_loss": 0.14536,
+    "train_acc": 0.98764,
+    "val_acc": 0.98553,
+    "lr": 8.136e-05,
+    "epoch_time_s": 77.18,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.65812,
+    "val_loss": 0.11642,
+    "train_acc": 0.99175,
+    "val_acc": 0.99295,
+    "lr": 6.151e-05,
+    "epoch_time_s": 77.23,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.64438,
+    "val_loss": 0.11656,
+    "train_acc": 0.99636,
+    "val_acc": 0.99259,
+    "lr": 3.949e-05,
+    "epoch_time_s": 77.16,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.64077,
+    "val_loss": 0.10513,
+    "train_acc": 0.9976,
+    "val_acc": 0.99638,
+    "lr": 1.964e-05,
+    "epoch_time_s": 77.23,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.6368,
+    "val_loss": 0.1028,
+    "train_acc": 0.99903,
+    "val_acc": 0.99675,
+    "lr": 5.9e-06,
+    "epoch_time_s": 79.5,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "peak_vram_mb": 417.49
+  }
+]

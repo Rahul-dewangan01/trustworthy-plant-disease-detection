@@ -1,0 +1,9 @@
+{
+  "primary_model": "efficientnet_b0",
+  "augmented_config": "A5_combined",
+  "num_samples": 24,
+  "mean_baseline_inside_leaf_ratio": 0.582,
+  "mean_augmented_inside_leaf_ratio": 0.6406,
+  "mean_baseline_top20_inside": 0.5895,
+  "mean_augmented_top20_inside": 0.7009
+}

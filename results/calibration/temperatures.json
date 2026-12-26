@@ -1,0 +1,22 @@
+{
+  "resnet50_A0_baseline": {
+    "temperature": 1.31852,
+    "cal_nll_before": 3.08789,
+    "cal_nll_after": 2.85787
+  },
+  "efficientnet_b0_A0_baseline": {
+    "temperature": 1.45123,
+    "cal_nll_before": 3.73525,
+    "cal_nll_after": 3.20938
+  },
+  "deit_tiny_A0_baseline": {
+    "temperature": 1.45435,
+    "cal_nll_before": 3.89134,
+    "cal_nll_after": 3.24538
+  },
+  "efficientnet_b0_A5_combined": {
+    "temperature": 1.24154,
+    "cal_nll_before": 2.71935,
+    "cal_nll_after": 2.585
+  }
+}
